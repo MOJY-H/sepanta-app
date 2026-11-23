@@ -97,7 +97,7 @@
   --animate-wiggle: wiggle 2s ease-in-out ;
   @keyframes wiggle {
     0% {
-    transform: translate-X(-30%);
+    transform: translateX(-30%);
     animation-timing-function: cubic-bezier(0, 0, 0, 1);
   }
   100% {
