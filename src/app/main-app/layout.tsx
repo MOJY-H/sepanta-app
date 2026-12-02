@@ -1,10 +1,10 @@
-import "../../app/globals.css";
+import "@/src/app/globals.css";
 import localFont from 'next/font/local'
-import { Header } from "@/app/main-app/components/Header";
+import { Header } from "@/src/app/main-app/components/Header";
 import { Geist } from "next/font/google";
-import { cn } from "@/lib/utils";
-import { Footer } from "../main-app/components/Footer";
-import ScrollToTopBtn from "../main-app/components/BtnToTop";
+import { cn } from "@/src/lib/utils";
+import { Footer } from "@/src/app/main-app/components/Footer";
+import ScrollToTopBtn from "@/src/app/main-app/components/BtnToTop";
 
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 

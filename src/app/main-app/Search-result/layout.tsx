@@ -1,7 +1,7 @@
-import "../app/globals.css";
+import "@/src/app/globals.css";
 import localFont from 'next/font/local'
-import { Header } from "@/app/main-app/components/Header";
-import { cn } from "@/lib/utils";
+import { Header } from "@/src/app/main-app/components/Header";
+import { cn } from "@/src/lib/utils";
 
 
 const IranYekanFN = localFont({

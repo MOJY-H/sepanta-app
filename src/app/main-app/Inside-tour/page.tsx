@@ -1,8 +1,7 @@
 import Image from "next/image";
 import bg from "../../../../public/pic/bg/mainBg.jpg";
-import { SearchBox } from "@/app/main-app/components/Search-box";
-import ScrollToTopBtn from "@/app/main-app/components/BtnToTop";
-import { Footer } from "@/app/main-app/components/Footer";
+import { SearchBox } from "@/src/app/main-app/components/Search-box";
+import ScrollToTopBtn from "@/src/app/main-app/components/BtnToTop";
 
 
 export default function Home() {
