@@ -1,6 +1,6 @@
 'use client'
 import Image from "next/image";
-import arrowUp from "../../public/pic/icons/arrowUp.svg"
+import arrowUp from "../../../../public/pic/icons/arrowUp.svg"
 import { LiquidGlass } from "./ui/liquid-glass";
 import { useEffect, useState } from "react";
 

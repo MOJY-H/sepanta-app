@@ -1,14 +1,14 @@
-import { Navbar } from "@/components/Navbar";
+import { Navbar } from "@/app/main-app/components/Navbar";
 import Image from "next/image";
-import Logo from "../../public/pic/logo/SepLogo.png"
-import heartWhite from "../../public/pic/icons/heartWhite.svg"
-import UserWhite from "../../public/pic/icons/UserWhite.svg"
+import Logo from "../../../../public/pic/logo/SepLogo.png"
+import heartWhite from "../../../../public/pic/icons/heartWhite.svg"
+import UserWhite from "../../../../public/pic/icons/UserWhite.svg"
 import { LiquidGlass } from "./ui/liquid-glass";
 
 export const Header = () => {
   return (
     <>  
-      <section className="bg-[#030104]">
+      <section className="bg-transparent">
         <div className="relative top-[30] z-1">
 
           <section className="flex justify-between w-full pl-8" >

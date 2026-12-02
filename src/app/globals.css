@@ -12,8 +12,9 @@
   /* --linear-g: linear-gradient(90deg, #FFB400 -16.67%, #F5F7F7 100%); */
 
   --space-16: 16;
-  --space-24: 20;
-  --space-32: 40;
+  --space-20: 20;
+  --space-24: 24;
+  --space-40: 40;
 
   --border-10:10px:
   --border-20:20px:
@@ -92,6 +93,8 @@
   --sidebar-ring: oklch(0.708 0 0);
 
 }
+
+
 
 @theme {
   --animate-wiggle: wiggle 2s ease-in-out ;
