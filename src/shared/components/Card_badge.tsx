@@ -1,6 +1,6 @@
-import { LiquidGlass } from "@/app/main-app/components/ui/liquid-glass";
+import { LiquidGlass } from "@/src/app/main-app/components/ui/liquid-glass";
 import Image from "next/image";
-import location from '../../../public/pic/icons/loaction.svg'
+import location from '@/public/pic/icons/loaction.svg'
 
 export const Card_badge = () => {
   return (
