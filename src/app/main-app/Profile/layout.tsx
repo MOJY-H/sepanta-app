@@ -6,7 +6,7 @@ import { cn } from "@/src/lib/utils";
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const IranYekanFN = localFont({
-  src: '../../public/font/IRANYekanFN.woff',
+  src: '@/public/font/IRANYekanFN.woff',
 })
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

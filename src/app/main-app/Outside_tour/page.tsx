@@ -2,7 +2,7 @@ import Image from "next/image";
 import bg from "@/public/pic/bg/mainBg.jpg";
 import { SearchBox } from "@/src/app/main-app/components/Search-box";
 import ScrollToTopBtn from "@/src/app/main-app/components/BtnToTop";
-import TitleDash from "../../../../public/pic/icons/TitleDash.svg";
+import TitleDash from "@/public/pic/icons/TitleDash.svg";
 import Tours_card from "@/src/shared/components/tours_card";
 
 

@@ -1,6 +1,6 @@
 import Image from "next/image"
-import Bg from "../../../../public/pic/icons/arrowUp.svg"
-import { LiquidGlass } from "./ui/liquid-glass"
+import Bg from "@/public/pic/icons/arrowUp.svg"
+import { LiquidGlass } from "./ui/liquid-glass" 
 
 export const Cart = () => {
   return (

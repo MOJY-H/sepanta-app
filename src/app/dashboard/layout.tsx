@@ -1,26 +1,26 @@
-import "./globals.css";
-import localFont from 'next/font/local'
-import { Geist } from "next/font/google";
-import { cn } from "@/src/lib/utils";
+// import "./globals.css";
+// import localFont from 'next/font/local'
+// import { Geist } from "next/font/google";
+// import { cn } from "@/src/lib/utils";
 
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
+// const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
-const IranYekanFN = localFont({
-  src: '../../public/font/IRANYekanFN.woff',
-})
+// const IranYekanFN = localFont({
+//   src: '../../public/font/IRANYekanFN.woff',
+// })
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
-  return (
-    <html
-      lang="fa"
-      dir="rtl"
-      className={cn("h-full", "bg-(--background)", "text-(--secondary)", IranYekanFN.className, "font-sans", geist.variable)} 
-    >
-      <body className='min-h-full flex flex-col'>
+// export default function RootLayout({ children }: LayoutProps<"/">) {
+//   return (
+//     <html
+//       lang="fa"
+//       dir="rtl"
+//       className={cn("h-full", "bg-(--background)", "text-(--secondary)", IranYekanFN.className, "font-sans", geist.variable)} 
+//     >
+//       <body className='min-h-full flex flex-col'>
 
-        {children}
+//         {children}
 
-      </body>
-    </html>
-  );
-}
+//       </body>
+//     </html>
+//   );
+// }

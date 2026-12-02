@@ -6,7 +6,7 @@ import { EffectCoverflow, Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/effect-coverflow";
 import "swiper/css/navigation";
-import Tours_card from "@/shared/components/tours_card";
+import Tours_card from "@/src/shared/components/tours_card";
 
 const slides = [1, 2, 3, 4, 5];
 
