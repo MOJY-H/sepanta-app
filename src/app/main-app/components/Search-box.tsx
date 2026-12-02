@@ -1,7 +1,7 @@
 import Image from "next/image"
-import location from "../../public/pic/icons/loaction.svg"
-import { LiquidGlass } from "./ui/liquid-glass"
-import search from '../../public/pic/icons/searchWhite.svg'
+import location from "@/public/pic/icons/loaction.svg"
+import { LiquidGlass } from "@/src/app/main-app/components/ui/liquid-glass"
+import search from '@/public/pic/icons/searchWhite.svg'
 
 export const SearchBox = () => {
   return (

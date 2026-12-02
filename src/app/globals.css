@@ -12,8 +12,9 @@
   /* --linear-g: linear-gradient(90deg, #FFB400 -16.67%, #F5F7F7 100%); */
 
   --space-16: 16;
-  --space-24: 20;
-  --space-32: 40;
+  --space-20: 20;
+  --space-24: 24;
+  --space-40: 40;
 
   --border-10:10px:
   --border-20:20px:
@@ -93,11 +94,13 @@
 
 }
 
+
+
 @theme {
   --animate-wiggle: wiggle 2s ease-in-out ;
   @keyframes wiggle {
     0% {
-    transform: translate-X(-30%);
+    transform: translateX(-30%);
     animation-timing-function: cubic-bezier(0, 0, 0, 1);
   }
   100% {
