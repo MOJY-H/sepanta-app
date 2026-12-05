@@ -2,6 +2,7 @@ import Image from "next/image";
 import bg from "@/public/pic/bg/mainBg.jpg";
 import { SearchBox } from "@/src/app/main-app/components/Search-box";
 import ScrollToTopBtn from "@/src/app/main-app/components/BtnToTop";
+import Tours_card from "@/src/shared/components/tours_card";
 
 
 export default function Home() {
@@ -9,7 +10,7 @@ export default function Home() {
     <>
       <ScrollToTopBtn />
 
-      <section className="flex flex-col gap-30 ">
+      <section className="px-10 flex flex-col gap-30 ">
         <div className=" relative z-0 bg-[#030104] -mt-25">
           <Image
             className=" w-full h-full animate-wiggle" 
@@ -54,6 +55,16 @@ export default function Home() {
           </div>
 
         </section>
+        <section className=" grid grid-cols-4 gap-x-6 gap-y-10 h-[853px]">
+            <Tours_card />
+            <Tours_card />
+            <Tours_card />
+            <Tours_card />
+            <Tours_card />
+            <Tours_card />
+            <Tours_card />
+            <Tours_card />
+          </section>
 
       </section>
     </>

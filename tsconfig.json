@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-, "src/app/main-app/Inside-tour"  ],
+, "src/app/main-app/Inside-tour", "src/app/main-app/(SearchPage)"  ],
   "exclude": ["node_modules"]
 }
