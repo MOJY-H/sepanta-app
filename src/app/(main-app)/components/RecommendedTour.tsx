@@ -1,4 +1,4 @@
-import CoverflowSlider from "@/src/app/(site)/main-app/components/Swipper";
+import CoverflowSlider from "@/src/app/(main-app)/components/Swipper";
 // import dynamic from "next/dynamic";
 // const CoverflowSlider = dynamic(() => import("@/app/main-app/components/Swipper"))
 import { DashTitle } from "@/src/shared/components/DashTitle";

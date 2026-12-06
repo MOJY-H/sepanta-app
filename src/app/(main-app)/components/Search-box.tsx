@@ -1,7 +1,7 @@
 'use client'
 import Image from "next/image"
 import location from "@/public/pic/icons/loaction.svg"
-import { LiquidGlass } from "@/src/app/(site)/main-app/components/ui/liquid-glass"
+import { LiquidGlass } from "@/src/app/(main-app)/components/ui/liquid-glass"
 import search from '@/public/pic/icons/search.svg'
 import { redirect } from "next/navigation"
 
@@ -40,7 +40,7 @@ export const SearchBox = () => {
         </section>
         <span className=" flex flex-col place-self-center rounded-full w-0.75 h-14 bg-[#FFFFFF7A] ml-4"></span>
         <section className="flex flex-1 gap-4 text-black place-self-center">
-          <button className={'flex place-content-center bg-[#FACD75] rounded-[31.5px] w-full h-[63px] place-self-center gap-4'} onClick={() => redirect('/main-app/SearchP')} >
+          <button className={'flex place-content-center bg-[#FACD75] rounded-[31.5px] w-full h-[63px] place-self-center gap-4'} onClick={() => redirect('/searchPage/result')} >
             <Image src={search} alt="search-bar" width={24} height={24} ></Image>
             <span className="flex place-self-center"> جستجو </span>
           </button>

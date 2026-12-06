@@ -1,7 +1,7 @@
 import Image from "next/image";
 import bg from "@/public/pic/bg/mainBg.jpg";
-import { SearchBox } from "@/src/app/(site)/main-app/components/Search-box";
-import ScrollToTopBtn from "@/src/app/(site)/main-app/components/BtnToTop";
+import { SearchBox } from "@/src/app/(main-app)/components/Search-box";
+import ScrollToTopBtn from "@/src/app/(main-app)/components/BtnToTop";
 import Tours_card from "@/src/shared/components/tours_card";
 
 
