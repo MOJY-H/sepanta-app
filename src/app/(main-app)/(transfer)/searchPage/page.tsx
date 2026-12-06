@@ -3,6 +3,7 @@
 const SearchPage = () => {
   return (
     <>
+    kirkir kir kirk irk rriirkk
       <div>
 
         <section className="">
