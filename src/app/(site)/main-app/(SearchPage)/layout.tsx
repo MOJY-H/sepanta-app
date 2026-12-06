@@ -1,25 +1,22 @@
 import "@/src/app/globals.css";
 import localFont from 'next/font/local'
-import { Geist } from "next/font/google";
 import { cn } from "@/src/lib/utils";
 
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const IranYekanFN = localFont({
   src: '../../../../public/font/IRANYekanFN.woff',
 })
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: LayoutProps<"/main-app">) {
   return (
     <html
       lang="fa"
       dir="rtl"
-      className={cn("h-full", "bg-(--background)", "text-(--secondary)", IranYekanFN.className, "font-sans", geist.variable)} 
+      className={cn("h-full", "bg-(--background)", "text-(--secondary)", IranYekanFN.className)} 
     >
       <body className='min-h-full'>
 
-          {children}
-
+        {children}
 
       </body>
     </html>

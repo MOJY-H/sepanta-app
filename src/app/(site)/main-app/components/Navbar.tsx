@@ -1,6 +1,6 @@
 'use client'
 import { useState } from "react"
-import { LiquidGlass } from "@/src/app/main-app/components/ui/liquid-glass"
+import { LiquidGlass } from "@/src/app/(site)/main-app/components/ui/liquid-glass"
 import Link from "next/link"
 
 export const Navbar = () => {

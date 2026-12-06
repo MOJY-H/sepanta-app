@@ -1,3 +1,4 @@
+'use client'
 import { Card_badge } from "./Card_badge";
 import { Card_text } from "./Card_text";
 

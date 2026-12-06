@@ -1,8 +1,7 @@
 import Image from "next/image";
 import bg from "@/public/pic/bg/mainBg.jpg";
-import { SearchBox } from "@/src/app/main-app/components/Search-box";
-import ScrollToTopBtn from "@/src/app/main-app/components/BtnToTop";
-import TitleDash from "@/public/pic/icons/TitleDash.svg";
+import { SearchBox } from "@/src/app/(site)/main-app/components/Search-box";
+import ScrollToTopBtn from "@/src/app/(site)/main-app/components/BtnToTop";
 import Tours_card from "@/src/shared/components/tours_card";
 
 
@@ -11,7 +10,7 @@ export default function Home() {
     <>
       <ScrollToTopBtn />
 
-      <section className="flex flex-col gap-30 ">
+      <section className="px-10 flex flex-col gap-30 ">
         <div className=" relative z-0 bg-[#030104] -mt-25">
           <Image
             className=" w-full h-full animate-wiggle" 
@@ -49,19 +48,14 @@ export default function Home() {
           <SearchBox />
         </div>
 
+        <section className="bg-[url('/pic/bg/second.jpg')] bg-cover flex flex-col gap-30">
+          <div className=" px-10 flex gap-(--space-20) flex-col relative">
+            <div className="flex h-50 absolute top-0 right-0 w-full bg-linear-to-b from-[#2A2A2A00] rotate-180 to-[#000000] shadow-2xl z-0"></div>
+            
+          </div>
 
-        <div className=" px-10 flex gap-(--space-20) flex-col">
-          <section className="flex gap-7">
-            <Image
-              className="-mb-4"
-              src={TitleDash}
-              alt="dashTitle"
-              width={90}
-              height={0}
-            />
-            <h2 className="text-[24px] py-[27px]"> تور های داخلی و خارجی </h2>
-          </section>
-          <section className=" grid grid-cols-4 gap-x-6 gap-y-10 h-[853px]">
+        </section>
+        <section className=" grid grid-cols-4 gap-x-6 gap-y-10 h-[853px]">
             <Tours_card />
             <Tours_card />
             <Tours_card />
@@ -71,7 +65,6 @@ export default function Home() {
             <Tours_card />
             <Tours_card />
           </section>
-        </div>
 
       </section>
     </>

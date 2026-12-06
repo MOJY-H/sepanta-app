@@ -1,6 +1,6 @@
 import Image from "next/image"
 import { LiquidGlass } from "./ui/liquid-glass"
-import discount from "../../../../public/pic/icons/discount.svg"
+import discount from "@/public/pic/icons/discount.svg"
 
 
 

@@ -1,10 +1,10 @@
 import Image from "next/image";
 import bg from "@/public/pic/bg/mainBg.jpg";
-import { SearchBox } from "@/src/app/main-app/components/Search-box";
+import { SearchBox } from "@/src/app/(site)/main-app/components/Search-box";
 import dash from '@/public/pic/icons/TitleDash.svg'
-import {Cart} from '@/src/app/main-app/components/hero_card';
-import { RecommendedTour } from "@/src/app/main-app/components/RecommendedTour";
-import { FeatureBar } from "@/src/app/main-app/components/FeatureBar";
+import {Cart} from '@/src/app/(site)/main-app/components/hero_card';
+import { RecommendedTour } from "@/src/app/(site)/main-app/components/RecommendedTour";
+import { FeatureBar } from "@/src/app/(site)/main-app/components/FeatureBar";
 
 
 

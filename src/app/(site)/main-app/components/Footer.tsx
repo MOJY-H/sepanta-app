@@ -1,8 +1,8 @@
 import Image from "next/image"
-import Towel from '../../../../public/pic/icons/Towel.svg'
-import logo from '../../../../public/pic/logo/SepLogo.png'
+import Towel from '@/public/pic/icons/Towel.svg'
+import logo from '@/public/pic/logo/SepLogo.png'
 import { LiquidGlass } from "./ui/liquid-glass"
-import arrowUp from "../../../../public/pic/icons/arrowUp.svg"
+import arrowUp from "@/public/pic/icons/arrowUp.svg"
 
 
 export const Footer = () => {
