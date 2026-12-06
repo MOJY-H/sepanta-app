@@ -1,7 +1,7 @@
 import { redirect } from "next/navigation"
 
 const page = () => {
-    redirect('main-app')
+    redirect('main-app/main-page')
   return (
     <>
 

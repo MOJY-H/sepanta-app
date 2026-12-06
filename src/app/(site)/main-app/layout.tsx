@@ -10,14 +10,12 @@ const IranYekanFN = localFont({
   src: '../../../../public/font/IRANYekanFN.woff',
 })
 
-export default function RootLayout({ children }: LayoutProps<"/main-app">) {
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="fa"
-      dir="rtl"
+    <div
       className={cn("h-full", "bg-(--background)", "text-(--secondary)", IranYekanFN.className )} 
     >
-      <body>
+      <div>
 
         <Header />  
 
@@ -27,7 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/main-app">) {
           <Footer />
         </div>
 
-      </body>
-    </html>
+      </div>
+    </div>
   );
 }
