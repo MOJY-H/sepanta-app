@@ -28,6 +28,8 @@ services:
       REDIS_URL: redis://redis:6379
       FRONTEND_URL: http://localhost:3000
       API_PUBLIC_URL: http://localhost:4000
+      COOKIE_SECURE: "false"
+      ENABLE_DOCS: "true"
     ports:
       - "4000:4000"
     volumes:
@@ -35,10 +37,11 @@ services:
     depends_on:
       mongo: { condition: service_healthy }
       redis: { condition: service_healthy }
+      seed: { condition: service_completed_successfully }
 
+  # Idempotent: creates the test admin/user, sample tours and settings on every start.
   seed:
     build: ./back
-    profiles: ["seed"]
     env_file: .env
     environment:
       NODE_ENV: production

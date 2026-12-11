@@ -19,6 +19,7 @@ const sampleTours = [
 async function main(): Promise<void> {
   await connectDb();
   await User.updateOne({ phone: '09120000000' }, { $setOnInsert: { fullName: 'مدیر سپنتا', role: 'admin' } }, { upsert: true });
+  await User.updateOne({ phone: '09121111111' }, { $setOnInsert: { fullName: 'کاربر تست', role: 'user' } }, { upsert: true });
   if ((await Settings.countDocuments()) === 0) await Settings.create({});
 
   if ((await Tour.countDocuments()) === 0) {
@@ -55,7 +56,7 @@ async function main(): Promise<void> {
       await syncTourFullStatus(tour._id);
     }
   }
-  logger.info('Seed complete (admin phone: 09120000000)');
+  logger.info('Seed complete (admin 09120000000, user 09121111111)');
   await disconnectDb();
   redis.disconnect();
 }

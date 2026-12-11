@@ -5,7 +5,7 @@ import helmet from 'helmet';
 import mongoose from 'mongoose';
 import { pinoHttp } from 'pino-http';
 import swaggerUi from 'swagger-ui-express';
-import { env, isProd } from './config/env.js';
+import { docsEnabled, env } from './config/env.js';
 import { redis } from './config/redis.js';
 import { swaggerSpec } from './config/swagger.js';
 import { errorHandler, notFoundHandler } from './middlewares/errorHandler.js';
@@ -24,7 +24,7 @@ export function createApp(): express.Express {
   const app = express();
   app.set('trust proxy', 1);
 
-  if (!isProd) {
+  if (docsEnabled) {
     app.get('/docs-json', (_req, res) => {
       res.json(swaggerSpec);
     });

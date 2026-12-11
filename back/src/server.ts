@@ -1,5 +1,5 @@
 import { createApp } from './app.js';
-import { env } from './config/env.js';
+import { docsEnabled, env } from './config/env.js';
 import { connectDb, disconnectDb } from './config/db.js';
 import { redis } from './config/redis.js';
 import { closePdfQueue, startPdfWorker } from './jobs/pdf.queue.js';
@@ -12,7 +12,7 @@ async function main(): Promise<void> {
   const workers = [startSmsWorker(), startPdfWorker(generateTicketPdf)];
   const server = createApp().listen(env.PORT, () => {
     logger.info(`Sepanta API listening on :${env.PORT} (${env.NODE_ENV})`);
-    if (env.NODE_ENV !== 'production') logger.info(`Swagger docs: ${env.API_PUBLIC_URL}/docs`);
+    if (docsEnabled) logger.info(`Swagger docs: ${env.API_PUBLIC_URL}/docs`);
   });
 
   const shutdown = async (signal: string): Promise<void> => {
