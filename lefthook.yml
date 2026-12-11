@@ -1,0 +1,7 @@
+# Runs on `git push`. A failing front build aborts the push.
+# Cross-platform: only npm + node are required (macOS, Linux, Windows).
+pre-push:
+  commands:
+    front-build:
+      glob: "front/**/*"
+      run: npm --prefix front run build

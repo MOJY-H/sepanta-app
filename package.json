@@ -1,0 +1,11 @@
+{
+  "name": "sepanta-app",
+  "private": true,
+  "description": "Root tooling only (git hooks). Apps live in front/ and back/.",
+  "scripts": {
+    "prepare": "lefthook install"
+  },
+  "devDependencies": {
+    "lefthook": "^2.3.2"
+  }
+}
