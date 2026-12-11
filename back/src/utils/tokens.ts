@@ -1,7 +1,7 @@
 import jwt from 'jsonwebtoken';
 import { createHash, randomUUID } from 'node:crypto';
 import type { CookieOptions, Response } from 'express';
-import { env, isProd } from '../config/env.js';
+import { cookieSecure, env } from '../config/env.js';
 import { tokenConfig } from '../config/business.js';
 
 export type Role = 'user' | 'admin';
@@ -39,7 +39,7 @@ export const hashToken = (token: string): string => createHash('sha256').update(
 export const ACCESS_COOKIE = 'access_token';
 export const REFRESH_COOKIE = 'refresh_token';
 
-const base: CookieOptions = { httpOnly: true, secure: isProd, sameSite: 'lax' };
+const base: CookieOptions = { httpOnly: true, secure: cookieSecure, sameSite: 'lax' };
 
 export function setAuthCookies(res: Response, access: string, refresh: string): void {
   res.cookie(ACCESS_COOKIE, access, { ...base, path: '/', maxAge: tokenConfig.accessTtlSeconds * 1000 });

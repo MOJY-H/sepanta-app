@@ -1,4 +1,5 @@
 import { randomInt, timingSafeEqual } from 'node:crypto';
+import { env } from '../../config/env.js';
 import { redis } from '../../config/redis.js';
 import { otpConfig, tokenConfig } from '../../config/business.js';
 import { messages } from '../../config/labels.js';
@@ -26,7 +27,7 @@ export async function sendOtp(phone: string): Promise<void> {
   if (sends === 1) await redis.expire(sendKey(phone), otpConfig.sendWindowSeconds);
   if (sends > otpConfig.maxSends) throw AppError.tooMany('OTP_TOO_MANY_REQUESTS', messages.otpTooMany);
 
-  const code = String(randomInt(0, 10 ** otpConfig.length)).padStart(otpConfig.length, '0');
+  const code = env.SMSIR_SANDBOX && env.DEV_OTP ? env.DEV_OTP : String(randomInt(0, 10 ** otpConfig.length)).padStart(otpConfig.length, '0');
   await redis.set(otpKey(phone), code, 'EX', otpConfig.ttlSeconds);
   await redis.del(triesKey(phone));
   await enqueueOtp(phone, code);
