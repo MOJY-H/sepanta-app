@@ -12,7 +12,7 @@ const tabs = [
 export const ProfileTabs = () => {
   const pathname = usePathname();
   return (
-    <nav className="flex gap-10 px-4">
+    <nav className="flex gap-10 px-4 py-6 place-self-center">
       {tabs.map(({ href, label, Icon }) => {
         const active = pathname === href;
         return (
