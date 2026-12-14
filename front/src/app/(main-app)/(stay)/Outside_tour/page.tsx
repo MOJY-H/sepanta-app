@@ -1,5 +1,6 @@
 import Image from "next/image";
-import bg from "@/public/pic/bg/mainBg.jpg";
+import bg1 from "@/public/pic/bg/Esfahanblur.svg";
+import bg2 from "@/public/pic/bg/EsfahanLight.png";
 import { SearchBox } from "@/src/app/(main-app)/components/Search-box";
 import ScrollToTopBtn from "@/src/app/(main-app)/components/BtnToTop";
 import TitleDash from "@/public/pic/icons/TitleDash.svg";
@@ -14,13 +15,20 @@ export default function Home() {
       <section className="flex flex-col gap-30 ">
         <div className=" relative z-0 bg-[#030104] -mt-25">
           <Image
-            className=" w-full h-full animate-wiggle" 
-            src={bg}
+            className=" w-full h-full animate-wiggles" 
+            src={bg1}
             alt="bg"
             width={1000}
             height={100}
           />
-          <div className="flex h-50 absolute bottom-0 w-full animate-wiggle bg-linear-to-b from-[#2A2A2A00] to-[#000000] shadow-2xl z-0"></div>
+          <Image
+            className=" absolute top-0 left-0 h-full w-[35%]  " 
+            src={bg2}
+            alt="bg"
+            width={1000}
+            height={100}
+          />
+          <div className="flex h-50 absolute bottom-0 w-full bg-linear-to-b from-[#2A2A2A00] to-[#000000] shadow-2xl z-0"></div>
           <section className="absolute top-[14%] flex flex-col place-self-center w-[95%]">
             <p className="flex gap-5">
               <span className="bg-[#FACD75] w-24 h-0.75 flex place-self-center rounded-full "></span>
