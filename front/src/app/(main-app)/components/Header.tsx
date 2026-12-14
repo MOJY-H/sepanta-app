@@ -4,6 +4,7 @@ import Logo from "@/public/pic/logo/SepLogo.png"
 import heartWhite from "@/public/pic/icons/heartWhite.svg"
 import UserWhite from "@/public/pic/icons/UserWhite.svg"
 import { LiquidGlass } from "./ui/liquid-glass";
+import Link from "next/link";
 
 export const Header = () => {
   return (
@@ -36,7 +37,7 @@ export const Header = () => {
                 </LiquidGlass>
               </div>
 
-              <div className="flex place-self-center border border-white/40 rounded-[20px] rounded-tr-4xl rounded-bl-4xl rounded-br-4xl rounded-tl-4xl">
+              <Link href={'/profile/edit'} className="flex place-self-center border border-white/40 rounded-[20px] rounded-tr-4xl rounded-bl-4xl rounded-br-4xl rounded-tl-4xl">
                 <LiquidGlass
                   radius={20}
                   bevelDepth={8}
@@ -48,7 +49,7 @@ export const Header = () => {
                     <Image src={UserWhite} alt="user" width={18} height={18}/>
                   </button>
                 </LiquidGlass>
-              </div>
+              </Link>
 
             </div>
 
