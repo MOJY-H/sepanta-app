@@ -1,8 +1,11 @@
 import Image from "next/image";
-import bg from "@/public/pic/bg/mainBg.jpg";
+import bg1 from "@/public/pic/bg/Esfahanblur.svg";
+import bg2 from "@/public/pic/bg/EsfahanLight.png";
+import bg3 from "@/public/pic/bg/takhtJ.png"
 import { SearchBox } from "@/src/app/(main-app)/components/Search-box";
 import ScrollToTopBtn from "@/src/app/(main-app)/components/BtnToTop";
 import Tours_card from "@/src/shared/components/tours_card";
+import "@/src/app/(main-app)/(stay)/Inside-tour/globals.css"
 
 
 export default function Home() {
@@ -10,15 +13,30 @@ export default function Home() {
     <>
       <ScrollToTopBtn />
 
-      <section className="px-10 flex flex-col gap-30 ">
-        <div className=" relative z-0 bg-[#030104] -mt-25">
+      <section className=" flex flex-col gap-30 ">
+        <div className=" relative z-0 bg-[#030104] -mt-25 ">
           <Image
-            className=" w-full h-full animate-wiggle" 
-            src={bg}
+            className=" w-full h-full " 
+            src={bg1}
             alt="bg"
             width={1000}
             height={100}
           />
+          <div className="flex absolute top-0 -left-[12%] h-full w-[50%]">
+            <Image
+              src={bg2}
+              alt="bg"
+              width={1000}
+              height={100}
+            />
+            <Image
+            className="rotate-180"
+              src={bg3}
+              alt="bg"
+              width={1000}
+              height={100}
+            />
+          </div>
           <div className="flex h-50 absolute bottom-0 w-full animate-wiggle bg-linear-to-b from-[#2A2A2A00] to-[#000000] shadow-2xl z-0"></div>
           <section className="absolute top-[14%] flex flex-col place-self-center w-[95%]">
             <p className="flex gap-5">

@@ -3,7 +3,7 @@ import localFont from 'next/font/local'
 import { cn } from "@/src/lib/utils";
 
 const IranYekanFN = localFont({
-  src: '../../../../public/font/IRANYekanFN.woff',
+  src: '../../../public/font/IRANYekanFN.woff',
 })
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -13,7 +13,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       dir="rtl"
       className={cn("h-full", "bg-(--background)", "text-(--secondary)", IranYekanFN.className)}
     >
+
       <body>{children}</body>
+      
     </html>
   );
 }

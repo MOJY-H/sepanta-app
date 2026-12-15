@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
+@import 'tailwindcss';
+@import 'tailwind-animations';
 
 @custom-variant dark (&:is(.dark *));
 
@@ -96,19 +98,9 @@
 
 
 
-@theme {
-  --animate-wiggle: wiggle 2s ease-in-out ;
-  @keyframes wiggle {
-    0% {
-    transform: translateX(-30%);
-    animation-timing-function: cubic-bezier(0, 0, 0, 1);
-  }
-  100% {
-    transform: none;
-    animation-timing-function: cubic-bezier(0, 0, 0.1, 1);
-  }
-  }
-}
+
+
+
 
 /* @theme inline {
   --font-heading: var(--font-sans);
