@@ -23,7 +23,7 @@ export const Header = () => {
             
             <div className="flex place-self-center gap-4">
 
-              <div className="flex place-self-center border border-white/40 rounded-[20px] rounded-tr-4xl rounded-bl-4xl rounded-br-4xl rounded-tl-4xl">
+              <Link href={'/sign-in'} className="flex place-self-center border border-white/40 rounded-[20px] rounded-tr-4xl rounded-bl-4xl rounded-br-4xl rounded-tl-4xl">
                 <LiquidGlass
                   radius={20}
                   bevelDepth={8}
@@ -35,9 +35,9 @@ export const Header = () => {
                             <Image className="ml-0.5" src={heartWhite} alt="heart" width={18} height={18}/>
                         </button>
                 </LiquidGlass>
-              </div>
+              </Link>
 
-              <Link href={'/profile/edit'} className="flex place-self-center border border-white/40 rounded-[20px] rounded-tr-4xl rounded-bl-4xl rounded-br-4xl rounded-tl-4xl">
+              <Link href={'/sign-in'} className="flex place-self-center border border-white/40 rounded-[20px] rounded-tr-4xl rounded-bl-4xl rounded-br-4xl rounded-tl-4xl">
                 <LiquidGlass
                   radius={20}
                   bevelDepth={8}
