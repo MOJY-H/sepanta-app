@@ -1,0 +1,44 @@
+import "./globals.css";
+import localFont from 'next/font/local'
+import { Geist } from "next/font/google";
+import { cn } from "@/src/lib/utils";
+import Sidebar from "@/src/app/(dashboard)/components/Sidebar";
+import Header from "@/src/app/(dashboard)/components/Header";
+const geist = Geist({subsets:['latin'],variable:'--font-sans'});
+
+const IranYekanFN = localFont({
+  src: '../../../public/font/IRANYekanFN.woff'
+})
+
+
+export default function RootLayout({ children }: LayoutProps<"/">) {
+
+
+  return (
+    <html
+      lang="fa"
+      dir="rtl"
+      className={cn("h-full", "bg-(--background)", "text-(--secondary)", IranYekanFN.className, "font-sans", geist.variable)} 
+    >
+      <body>
+
+        <section className=' flex '>
+          
+          <Sidebar  />
+
+          <div className=" w-full flex flex-col px-[1%]">
+
+
+              <Header />
+              
+
+
+            {children}
+
+          </div>
+        </section>  
+
+      </body>
+    </html>
+  );
+}
