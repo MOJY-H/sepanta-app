@@ -51,7 +51,7 @@ export default function Home() {
                         </div>
                         { role == 'admin' ? 
                           (
-                            <button onClick={() => redirect('/admin')} type="submit" className="flex bg-[#FACD75] rounded-[26.5px] text-[24px] text-black place-content-center gap-4 place-items-center py-2 cursor-pointer">
+                            <button onClick={() => redirect('/main')} type="submit" className="flex bg-[#FACD75] rounded-[26.5px] text-[24px] text-black place-content-center gap-4 place-items-center py-2 cursor-pointer">
                               <LogOutIcon />
                               <span> ورود </span> 
                             </button>
