@@ -11,7 +11,7 @@ export const Table = () => {
 
   return (
     <>
-        <table className=" w-full border-spacing-10 ">
+        <table className=" w-full border-spacing-10">
 
             <thead>
             
@@ -19,24 +19,28 @@ export const Table = () => {
                     {
                       path == '/main' ? 
                         mockResponse.data.tableHeaders_main.map((items , i)=>(
-                            <th key={i} className="py-2"> 
+                            <th key={i} className="py-10"> 
                                 {items.title}
                             </th>
                         ))
                     : path == '/tour_manage' ?
                         mockResponse.data.tableHeaders_schedule.map((items , i)=>(
-                            <th key={i} className="py-2"> 
+                            <th key={i} className="py-10"> 
                                 {items.title}
                             </th>
                         ))
                     : path == '/financial' ?
                         mockResponse.data.tableHeaders_finance.map((items , i)=>(
-                            <th key={i} className="py-2">
+                            <th key={i} className="py-10">
                                 {items.title}
                             </th>
                         ))
                     :
-                        <span>nothing</span>
+                        mockResponse.data.Users.tableHeaders_passengers.map((items , i)=>(
+                            <th key={i} className="py-10">
+                                {items.title}
+                            </th>
+                        ))
                     }
                 </tr>
                 
@@ -80,18 +84,31 @@ export const Table = () => {
                             </tr>
                         )) 
                     : 
-                    mockResponse.data.tourSchedules.map((items , i)=>(
-                        <tr className="text-center" key={i}>
-                            <td className="py-8"> {items.id} </td>
-                            <td> {items.title} </td>
-                            <td> {items.departureDate} </td>
-                            <td> {items.returnDate} </td>
-                            <td> {items.code} </td>
-                            <td> {items.capacity} </td>
-                            <td> {items.status} </td>
-                            <td className="flex place-self-center py-8"> <MenuIcon /> </td>
-                        </tr>
-                    ))     
+                    mockResponse.data.Users.passengers.map((items) => {
+                        let flag = false ;
+                        items.id % 2 == 0 ? flag = true : null ;
+
+                        return(
+                            flag == false ? 
+                            <tr className="text-center bg-[#F9F9F9]" key={items.id}>
+                                <td className="py-8"> {items.id} </td>
+                                <td> {items.name} </td>
+                                <td> {items.reserveCount} </td>
+                                <td> {items.lastReserve} </td>
+                                <td> {items.title} </td>
+                                <td className="flex place-self-center py-8"> <MenuIcon /> </td>
+                            </tr>
+                            :
+                            <tr className="text-center bg-[#FACD754D]" key={items.id}>
+                                <td className="py-8"> {items.id} </td>
+                                <td> {items.name} </td>
+                                <td> {items.reserveCount} </td>
+                                <td> {items.lastReserve} </td>
+                                <td> {items.title} </td>
+                                <td className="flex place-self-center py-8"> <MenuIcon /> </td>
+                            </tr>
+                        )
+                    })    
                 }   
 
             </tbody>

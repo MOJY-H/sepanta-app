@@ -2,7 +2,7 @@ import { Calendar, ChevronDown } from "lucide-react"
 import "@/src/app/(dashboard)/globals.css"
 import {mockResponse} from "@/src/app/(dashboard)/data"
 import { Table } from "../components/Table"
-import { SalesChart } from "../components/chart"
+import { ChartLineDefault } from "@/src/app/(dashboard)/components/chart"
 
 
 
@@ -40,7 +40,7 @@ const page = () => {
             </section>
             <section className="flex flex-col gap-6">
                 <h2 className="text-[24px] "> نمودار فروش </h2>
-                <SalesChart />
+                <ChartLineDefault />
                 <section className="grid grid-cols-4 place-items-center pb-10">
                     <div className="flex gap-2">
                         <span className="bg-pink-300 w-7 h-7 rounded-full"></span>

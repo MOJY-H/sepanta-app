@@ -77,5 +77,23 @@ export const mockResponse = {
         { id: 4, name: "کیش", color: "#D1D1D1", active: false, points: [] as { x: number; y: number }[] },
       ],
     },
+    Users : {
+      tableHeaders_passengers: [
+        { id: 1, title: "ردیف" },
+        { id: 2, title: "نام مسافرین" },
+        { id: 3, title: "تعداد رزرو تور" },
+        { id: 4, title: "آخرین رزرو" },
+        { id: 5, title: "عنوان" },
+        { id: 6, title: "" },
+      ],
+      passengers: [
+        { id: 1, name: "هانا عبداللهی", reserveCount: 2, lastReserve: "1405/6/20", title: "ارمنستان" },
+        { id: 2, name: "محمد صادقی کیا", reserveCount: 3, lastReserve: "1405/6/25", title: "دبی" },
+        { id: 3, name: "مهرنوش آرست", reserveCount: 1, lastReserve: "1405/4/4", title: "ترکیه" },
+        { id: 4, name: "معصومه آقچه لو", reserveCount: 1, lastReserve: "1405/3/10", title: "رامسر" },
+        { id: 5, name: "لیندا حسینی", reserveCount: 4, lastReserve: "1405/7/10", title: "لاهیجان" },
+        { id: 6, name: "مهدی عبداللهی", reserveCount: 2, lastReserve: "1405/7/21", title: "اصفهان" },
+      ],
+    }
   },
 };

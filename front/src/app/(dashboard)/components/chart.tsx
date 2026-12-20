@@ -1,49 +1,73 @@
-'use client'
+"use client"
+import { CartesianGrid, Line, LineChart, XAxis , YAxis} from "recharts"
+
 import {
-  LineChart, Line, XAxis, YAxis, CartesianGrid, ResponsiveContainer,
-} from "recharts";
-import { mockResponse } from "@/src/app/(dashboard)/data";
+  ChartContainer,
+  ChartTooltip,
+  ChartTooltipContent,
+  type ChartConfig,
+} from "@/components/ui/chart"
 
-export const SalesChart = () => {
-  const series = mockResponse.data.salesChart.series[0]; // رامسر
+export const description = "A line chart"
 
+const chartData = [
+  { month: "0", desktop: 54 },
+  { month: "10", desktop: 54 },
+  { month: "20", desktop: 57 },
+  { month: "30", desktop: 59.5 },
+  { month: "40", desktop: 62.5 },
+  { month: "50", desktop: 65.3 },
+  { month: "60", desktop: 66.8 },
+  { month: "70", desktop: 68 },
+  { month: "80", desktop: 69 },
+  { month: "90", desktop: 70 },
+]
+
+const chartConfig = {
+  desktop: {
+    label: "Desktop",
+    color: "pink",
+  },
+} satisfies ChartConfig
+
+export function ChartLineDefault() {
   return (
-    <div className="w-full h-[320px]" dir="ltr">
-      <ResponsiveContainer width="100%" height="100%">
-        <LineChart data={series.points} margin={{ top: 10, right: 20, left: 0, bottom: 0 }}>
-          <CartesianGrid stroke="#444" strokeDasharray="4 4" />
-
-          <XAxis
-            dataKey="x"
-            type="number"
-            domain={[0, 90]}
-            ticks={[0, 10, 20, 30, 40, 50, 60, 70, 80, 90]}
-            stroke="#B0679B"
-            strokeWidth={4}
-            tick={{ fill: "#B0679B", fontSize: 12 }}
-            tickLine={false}
-          />
-
-          <YAxis
-            type="number"
-            domain={[0, 80]}
-            ticks={[0, 10, 20, 30, 40, 50, 60, 70, 80]}
-            stroke="#B0679B"
-            strokeWidth={4}
-            tick={{ fill: "#B0679B", fontSize: 12 }}
-            tickLine={false}
-          />
-
-          <Line
-            type="monotone"
-            dataKey="y"
-            stroke="#FF8BA0"
-            strokeWidth={3}
-            dot={false}
-            isAnimationActive={false}
-          />
-        </LineChart>
-      </ResponsiveContainer>
-    </div>
-  );
-};
+        <ChartContainer className="h-100" config={chartConfig}>
+            <LineChart
+                accessibilityLayer
+                data={chartData}
+                margin={{
+                left: 12,
+                right: 12,
+                }}
+            >
+                <CartesianGrid vertical={false} />
+                <CartesianGrid horizontal={false} />
+                <XAxis
+                dataKey="month"
+                tickLine={false}
+                axisLine={false}
+                tickMargin={8}
+                tickFormatter={(value) => value.slice(0, 3)}
+                />
+                <YAxis 
+                dataKey="month"
+                tickLine={false}
+                axisLine={false}
+                tickMargin={10}
+                />
+                <ChartTooltip
+                cursor={false}
+                content={<ChartTooltipContent hideLabel />}
+                />
+                <Line
+                dataKey="desktop"
+                type="natural"
+                stroke="var(--color-desktop)"
+                strokeWidth={2}
+                dot={false}
+                />
+            </LineChart>
+        </ChartContainer>
+  )
+}
