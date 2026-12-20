@@ -94,8 +94,6 @@
 
 }
 
-
-
 @theme {
   --animate-wiggle: wiggle 2s ease-in-out ;
   @keyframes wiggle {
