@@ -26,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           
           <Sidebar  />
 
-          <div className=" w-full flex flex-col px-[1%]">
+          <div className=" w-full flex flex-col px-[1%] gap-10 ">
 
 
               <Header />

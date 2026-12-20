@@ -22,7 +22,7 @@ const Sidebar = () => {
         },
         {
             title: " تورها ",
-            rout: '/tour',
+            rout: '/tours',
             default_icon: <TicketIcon />,
             trigger_icon: <TicketIcon color="#FFB931"/>
         },
@@ -58,23 +58,27 @@ const Sidebar = () => {
   return (
         <div className="relative">
 
-            <aside className="relative bg-[#D9D9D933] w-53 h-full flex flex-col place-items-center max-md:hidden">
-                <Image src={logo} alt="logo" width={130} height={130}/>
-                <div className="flex flex-col place-self-start gap-6">
-                    {
-                    Sidebar.map((item , i) => (
-                        <Link href={item.rout} key={i}>
-                            <div className={`flex gap-4 place-items-center `} >
-                                <section className="pr-6 gap-3 flex place-items-center">
-                                { path === item.rout ? (<span className="bg-[#FFB931] w-1 h-10 rounded-full"></span>) : (<span className=" w-1 h-10 ">  </span>) }
-                                { path === item.rout ? item.trigger_icon : item.default_icon }
-                                </section>
-                                {item.title}
-                            </div>    
-                        </Link>
-                    ))
-                    }
-                </div>
+            <aside className="bg-[#D9D9D933] w-53 h-full max-md:hidden ">
+                <section className=" flex flex-col place-items-center sticky top-0">
+                    <div className="place-items-center place-content-center">
+                        <Image  src={logo} alt="logo" width={130} height={130}/>
+                    </div>
+                    <div className="flex flex-col place-self-start gap-6">
+                        {
+                        Sidebar.map((item , i) => (
+                            <Link href={item.rout} key={i}>
+                                <div className={`flex gap-4 place-items-center `} >
+                                    <section className="pr-6 gap-3 flex place-items-center">
+                                    { path === item.rout ? (<span className="bg-[#FFB931] w-1 h-10 rounded-full"></span>) : (<span className=" w-1 h-10 ">  </span>) }
+                                    { path === item.rout ? item.trigger_icon : item.default_icon }
+                                    </section>
+                                    {item.title}
+                                </div>    
+                            </Link>
+                        ))
+                        }
+                    </div>
+                </section>    
             </aside>
             {
                 open == true ?
