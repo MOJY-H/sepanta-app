@@ -1,9 +1,13 @@
-
+import {Uploader} from "../components/uploader"
 
 
 const page = () => {
   return (
-    <div>page</div>
+    <>
+        <div>
+            <Uploader />
+        </div>
+    </>
   )
 }
 
