@@ -8,10 +8,10 @@ export const FeatureBar = () => {
   return (
     <>
         <LiquidGlass
-        radius={19}
-        bevelDepth={300}
-        tint={0.13} 
-        className="flex bg-[#B271001A] w-[75%] h-[169px] border-t border-b rounded-sm  border-white/25 justify-between place-self-center px-8"
+          radius={19}
+          bevelDepth={300}  
+          tint={0.13} 
+          className="flex bg-[#B271001A] w-[75%] h-[169px] border-t border-b rounded-sm  border-white/25 justify-between place-self-center px-8"
       > 
         <section className="flex flex-1 h-10 place-self-center gap-8">  
           <Image src={discount} alt="search-bar" width={24} height={24} ></Image>

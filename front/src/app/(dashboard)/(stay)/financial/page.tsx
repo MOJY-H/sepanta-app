@@ -1,8 +1,8 @@
 import { Calendar, ChevronDown } from "lucide-react"
-import "@/src/app/(dashboard)/globals.css"
-import {mockResponse} from "@/src/app/(dashboard)/data"
+import "@/src/app/(dashboard)/(stay)/globals.css"
+import {mockResponse} from "@/src/app/(dashboard)/(stay)/data"
 import { Table } from "../components/Table"
-import { ChartLineDefault } from "@/src/app/(dashboard)/components/chart"
+import { ChartLineDefault } from "@/src/app/(dashboard)/(stay)/components/chart"
 
 
 

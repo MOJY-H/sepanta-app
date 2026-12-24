@@ -1,8 +1,8 @@
 'use client'
 import { MenuIcon } from "lucide-react";
-import "@/src/app/(dashboard)/globals.css"
-import { mockResponse } from "@/src/app/(dashboard)/data";
-import { usePathname } from "next/navigation";
+import "@/src/app/(dashboard)/(stay)/globals.css"
+import { mockResponse } from "@/src/app/(dashboard)/(stay)/data";
+import { redirect, usePathname } from "next/navigation";
 
 
 export const Table = () => {
@@ -86,6 +86,7 @@ export const Table = () => {
                     : 
                     mockResponse.data.Users.passengers.map((items) => {
                         let flag = false ;
+                        const usershow = false ;
                         items.id % 2 == 0 ? flag = true : null ;
 
                         return(
@@ -96,7 +97,7 @@ export const Table = () => {
                                 <td> {items.reserveCount} </td>
                                 <td> {items.lastReserve} </td>
                                 <td> {items.title} </td>
-                                <td className="flex place-self-center py-8"> <MenuIcon /> </td>
+                                <td className="flex place-self-center py-8 cursor-pointer" onClick={() => redirect('/user_data')}> <MenuIcon /> </td>
                             </tr>
                             :
                             <tr className="text-center bg-[#FACD754D]" key={items.id}>
@@ -105,7 +106,7 @@ export const Table = () => {
                                 <td> {items.reserveCount} </td>
                                 <td> {items.lastReserve} </td>
                                 <td> {items.title} </td>
-                                <td className="flex place-self-center py-8"> <MenuIcon /> </td>
+                                <td className="flex place-self-center py-8 cursor-pointer" > <MenuIcon /> </td>
                             </tr>
                         )
                     })    

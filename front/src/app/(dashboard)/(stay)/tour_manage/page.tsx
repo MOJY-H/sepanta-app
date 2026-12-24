@@ -1,6 +1,6 @@
-import { Table } from "@/src/app/(dashboard)/components/Table";
+import { Table } from "@/src/app/(dashboard)/(stay)/components/Table";
 import { PlusIcon, SearchIcon } from "lucide-react";
-import '@/src/app/(dashboard)/globals.css'
+import '@/src/app/(dashboard)/(stay)/globals.css'
 
 const page = () => {
   return (

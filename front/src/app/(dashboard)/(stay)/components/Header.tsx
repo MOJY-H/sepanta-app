@@ -39,7 +39,12 @@ const SidebarItems = [
           title: " جزییات تور ",
           rout: '/tour_detail',
           default_icon: <Map width={40} height={40} />
-      }
+      },
+      {
+          title: " مودال داشبورد ",
+          rout: '/(.)main',
+          default_icon: <LayoutDashboardIcon width={40} height={40} />
+      },
   ]
 
 
