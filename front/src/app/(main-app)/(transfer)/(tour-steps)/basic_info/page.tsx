@@ -1,12 +1,7 @@
+import { getPassengerForm } from "../api/stepper-data";
+import PassengerForm from "../components/PassengerForm";
 
-
-
-const page = () => {
-  return (
-    <>
-        
-    </>
-  )
+export default async function BasicInfoPage() {
+  const data = await getPassengerForm();
+  return <PassengerForm data={data} />;
 }
-
-export default page
