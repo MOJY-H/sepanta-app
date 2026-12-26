@@ -3,7 +3,7 @@ import { BriefcaseIcon, Calendar1Icon, DollarSignIcon, PlusIcon, Users2Icon } fr
 import '@/src/app/(dashboard)/(stay)/globals.css'
 import { Table } from "@/src/app/(dashboard)/(stay)/components/Table";
 import { mockResponse } from "@/src/app/(dashboard)/(stay)/data";
-import { redirect } from "next/navigation";
+import Link from "next/link";
 
 export const icons: Record< string , React.ElementType > = {
   dollar : DollarSignIcon ,
@@ -46,10 +46,10 @@ export default function Home() {
             <section className="overflow-auto">
               <Table />
             </section>  
-            <button className="text-[20px] flex bg-[#FFB931] w-50 py-[10px] px-[16px] rounded-[10px] cursor-pointer" type="button" onClick={() => redirect('/(.)main')}>
+            <Link href="/add-tour" className="text-[20px] flex bg-[#FFB931] w-50 py-[10px] px-[16px] rounded-[10px] cursor-pointer">
               <PlusIcon width={20} className="place-self-center ml-2" />
               افزودن تور جدید
-            </button>
+            </Link>
             <div></div>
             <div></div>
             <div></div>

@@ -1,31 +1,15 @@
 "use client"
 import { useRouter } from "next/navigation";
-import {
-  Dialog,
-  DialogOverlay,
-  DialogContent
-} from "@/components/ui/dialog"
+import { Dialog, DialogContent } from "@/components/ui/dialog"
 
-
-
-
-export function Modal({children}:{children:React.ReactNode}){
-
+export function Modal({ children }: { children: React.ReactNode }) {
     const router = useRouter();
 
-    const handleOpen = () => router.back() ;
-
-    return(
-        <Dialog defaultOpen={true} open={true} onOpenChange={handleOpen}>
-            <DialogOverlay>
-                <DialogContent className={`overflow-y-hidden`}>
-                    {children}
-                </DialogContent>
-            </DialogOverlay>
+    return (
+        <Dialog open onOpenChange={(open) => { if (!open) router.back() }}>
+            <DialogContent className="max-h-[90vh] overflow-y-auto sm:max-w-lg" dir="rtl">
+                {children}
+            </DialogContent>
         </Dialog>
     )
-
 }
-
-
-
