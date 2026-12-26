@@ -11,7 +11,7 @@ const IranYekanFN = localFont({
 })
 
 
-export default function RootLayout({modal , children } : {modal:React.ReactNode ; children:React.ReactNode}) {
+export default function RootLayout({ children } : {modal:React.ReactNode ; children:React.ReactNode}) {
 
 
   return (
@@ -29,8 +29,7 @@ export default function RootLayout({modal , children } : {modal:React.ReactNode 
 
 
             <Header />
-              
-            {modal}
+            
             {children}
 
           </div>
