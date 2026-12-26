@@ -1,3 +1,4 @@
+"use client"
 import {
   BookOpen,
   Building2,
@@ -11,6 +12,7 @@ import {
   Users,
   Waves,
 } from "lucide-react";
+import { redirect } from "next/navigation";
 import type { ComponentType } from "react";
 
 type Icon = ComponentType<{ className?: string; strokeWidth?: number }>;
@@ -74,7 +76,7 @@ export default function SingleTourPage() {
               <span className="text-[20px] flex gap-4 items-center font-bold"> {tour.price} <span className="text-[16px]"> تومان </span> </span>
               <span className="text-[16px]">(به ازای هر نفر)</span>
             </p>
-            <button type="button" className="flex items-center justify-center gap-2 rounded-full bg-[#FACD75] py-2.5 text-[13px] text-black">
+            <button type="button" className="flex items-center justify-center gap-2 rounded-full bg-[#FACD75] py-2.5 text-[13px] text-black cursor-pointer" onClick={() => redirect('/basic_info')}>
               <CalendarDays className="h-6 w-4" />
               رزرو تور
             </button>
